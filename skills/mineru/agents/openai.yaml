@@ -1,0 +1,4 @@
+interface:
+  display_name: "MinerU Parser"
+  short_description: "Parse documents with MinerU and bypass proxy TLS failures."
+  default_prompt: "Use $mineru to parse this document into Markdown and save the result to the requested output folder."
